@@ -1,4 +1,4 @@
-FROM alpine:3.24
+FROM alpine:3.25
 
 ENV SDL_VIDEODRIVER=dummy SDL_AUDIODRIVER=dummy
 
